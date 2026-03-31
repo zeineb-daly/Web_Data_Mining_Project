@@ -1,0 +1,167 @@
+@prefix : <http://example.org/mental-health/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+:AnxietyDisorder rdf:type :PsychologicalDisorder ;
+    rdfs:label "Anxiety disorder"@en ;
+    :hasSymptom :Restlessness, :Fatigue, :SleepDisturbance, :ExcessiveWorry ;
+    :treatedBy :CognitiveBehavioralTherapy, :SelectiveSerotoninReuptakeInhibitor ;
+    :managedBy :Psychiatrist, :ClinicalPsychologist .
+
+:MajorDepressiveDisorder rdf:type :PsychologicalDisorder ;
+    rdfs:label "Major depressive disorder"@en ;
+    :hasSymptom :PersistentSadness, :LossOfInterest, :Fatigue, :SleepDisturbance ;
+    :treatedBy :CognitiveBehavioralTherapy, :InterpersonalTherapy, :Fluoxetine ;
+    :managedBy :Psychiatrist, :ClinicalPsychologist .
+
+:ObsessiveCompulsiveDisorder rdf:type :PsychologicalDisorder ;
+    rdfs:label "Obsessive-compulsive disorder"@en ;
+    :hasSymptom :Obsessions, :Compulsions, :Anxiety ;
+    :treatedBy :ExposureAndResponsePrevention, :Sertraline ;
+    :managedBy :Psychiatrist, :ClinicalPsychologist .
+
+:PostTraumaticStressDisorder rdf:type :PsychologicalDisorder ;
+    rdfs:label "Post-traumatic stress disorder"@en ;
+    :hasSymptom :Flashbacks, :Hypervigilance, :Nightmares, :AvoidanceBehavior ;
+    :treatedBy :TraumaFocusedTherapy, :EyeMovementDesensitizationAndReprocessing ;
+    :managedBy :Psychiatrist, :TraumaTherapist .
+
+:SocialAnxietyDisorder rdf:type :PsychologicalDisorder ;
+    rdfs:label "Social anxiety disorder"@en ;
+    :hasSymptom :FearOfJudgment, :AvoidanceBehavior, :Sweating, :Trembling ;
+    :treatedBy :CognitiveBehavioralTherapy, :Sertraline ;
+    :managedBy :Psychiatrist, :ClinicalPsychologist .
+
+:SpecificPhobia rdf:type :PsychologicalDisorder ;
+    rdfs:label "Specific phobia"@en ;
+    :hasSymptom :PanicAttack, :AvoidanceBehavior, :IntenseFear ;
+    :treatedBy :ExposureTherapy ;
+    :managedBy :ClinicalPsychologist .
+
+:PanicDisorder rdf:type :PsychologicalDisorder ;
+    rdfs:label "Panic disorder"@en ;
+    :hasSymptom :PanicAttack, :Sweating, :ChestPain, :ShortnessOfBreath ;
+    :treatedBy :CognitiveBehavioralTherapy, :Sertraline ;
+    :managedBy :Psychiatrist, :ClinicalPsychologist .
+
+:GeneralizedAnxietyDisorder rdf:type :PsychologicalDisorder ;
+    rdfs:label "Generalized anxiety disorder"@en ;
+    :hasSymptom :ExcessiveWorry, :Fatigue, :Irritability, :SleepDisturbance ;
+    :treatedBy :CognitiveBehavioralTherapy, :Buspirone ;
+    :managedBy :Psychiatrist, :ClinicalPsychologist .
+
+:CognitiveBehavioralTherapy rdf:type :Therapy ;
+    rdfs:label "Cognitive behavioral therapy"@en ;
+    :therapyType "psychotherapy"^^xsd:string ;
+    :usedFor :AnxietyDisorder, :MajorDepressiveDisorder, :SocialAnxietyDisorder, :PanicDisorder, :GeneralizedAnxietyDisorder .
+
+:InterpersonalTherapy rdf:type :Therapy ;
+    rdfs:label "Interpersonal therapy"@en ;
+    :therapyType "psychotherapy"^^xsd:string ;
+    :usedFor :MajorDepressiveDisorder .
+
+:ExposureTherapy rdf:type :Therapy ;
+    rdfs:label "Exposure therapy"@en ;
+    :therapyType "behavioral therapy"^^xsd:string ;
+    :usedFor :SpecificPhobia .
+
+:ExposureAndResponsePrevention rdf:type :Therapy ;
+    rdfs:label "Exposure and response prevention"@en ;
+    :therapyType "behavioral therapy"^^xsd:string ;
+    :usedFor :ObsessiveCompulsiveDisorder .
+
+:TraumaFocusedTherapy rdf:type :Therapy ;
+    rdfs:label "Trauma-focused therapy"@en ;
+    :therapyType "psychotherapy"^^xsd:string ;
+    :usedFor :PostTraumaticStressDisorder .
+
+:EyeMovementDesensitizationAndReprocessing rdf:type :Therapy ;
+    rdfs:label "Eye movement desensitization and reprocessing"@en ;
+    :therapyType "psychotherapy"^^xsd:string ;
+    :usedFor :PostTraumaticStressDisorder .
+
+:SelectiveSerotoninReuptakeInhibitor rdf:type :MedicationClass ;
+    rdfs:label "Selective serotonin reuptake inhibitor"@en .
+
+:Fluoxetine rdf:type :Medication ;
+    rdfs:label "Fluoxetine"@en ;
+    :belongsToClass :SelectiveSerotoninReuptakeInhibitor ;
+    :usedFor :MajorDepressiveDisorder .
+
+:Sertraline rdf:type :Medication ;
+    rdfs:label "Sertraline"@en ;
+    :belongsToClass :SelectiveSerotoninReuptakeInhibitor ;
+    :usedFor :ObsessiveCompulsiveDisorder, :SocialAnxietyDisorder, :PanicDisorder .
+
+:Buspirone rdf:type :Medication ;
+    rdfs:label "Buspirone"@en ;
+    :usedFor :GeneralizedAnxietyDisorder .
+
+:Psychiatrist rdf:type :Specialist ;
+    rdfs:label "Psychiatrist"@en .
+
+:ClinicalPsychologist rdf:type :Specialist ;
+    rdfs:label "Clinical psychologist"@en .
+
+:TraumaTherapist rdf:type :Specialist ;
+    rdfs:label "Trauma therapist"@en .
+
+:Restlessness rdf:type :Symptom ; rdfs:label "Restlessness"@en .
+:Fatigue rdf:type :Symptom ; rdfs:label "Fatigue"@en .
+:SleepDisturbance rdf:type :Symptom ; rdfs:label "Sleep disturbance"@en .
+:ExcessiveWorry rdf:type :Symptom ; rdfs:label "Excessive worry"@en .
+:PersistentSadness rdf:type :Symptom ; rdfs:label "Persistent sadness"@en .
+:LossOfInterest rdf:type :Symptom ; rdfs:label "Loss of interest"@en .
+:Obsessions rdf:type :Symptom ; rdfs:label "Obsessions"@en .
+:Compulsions rdf:type :Symptom ; rdfs:label "Compulsions"@en .
+:Anxiety rdf:type :Symptom ; rdfs:label "Anxiety"@en .
+:Flashbacks rdf:type :Symptom ; rdfs:label "Flashbacks"@en .
+:Hypervigilance rdf:type :Symptom ; rdfs:label "Hypervigilance"@en .
+:Nightmares rdf:type :Symptom ; rdfs:label "Nightmares"@en .
+:AvoidanceBehavior rdf:type :Symptom ; rdfs:label "Avoidance behavior"@en .
+:FearOfJudgment rdf:type :Symptom ; rdfs:label "Fear of judgment"@en .
+:Sweating rdf:type :Symptom ; rdfs:label "Sweating"@en .
+:Trembling rdf:type :Symptom ; rdfs:label "Trembling"@en .
+:PanicAttack rdf:type :Symptom ; rdfs:label "Panic attack"@en .
+:IntenseFear rdf:type :Symptom ; rdfs:label "Intense fear"@en .
+:ChestPain rdf:type :Symptom ; rdfs:label "Chest pain"@en .
+:ShortnessOfBreath rdf:type :Symptom ; rdfs:label "Shortness of breath"@en .
+:Irritability rdf:type :Symptom ; rdfs:label "Irritability"@en .
+
+:Agoraphobia rdf:type :PsychologicalDisorder ;
+    rdfs:label "Agoraphobia"@en ;
+    :hasSymptom :PanicAttack, :AvoidanceBehavior, :Dizziness, :Nausea ;
+    :treatedBy :ExposureTherapy, :Escitalopram ;
+    :managedBy :Psychiatrist, :ClinicalPsychologist .
+
+:BipolarDisorder rdf:type :PsychologicalDisorder ;
+    rdfs:label "Bipolar disorder"@en ;
+    :hasSymptom :MoodSwing, :Irritability, :SleepDisturbance, :Fatigue ;
+    :treatedBy :Psychoeducation, :MoodStabilizer ;
+    :managedBy :Psychiatrist .
+
+:MindfulnessBasedCognitiveTherapy rdf:type :Therapy ;
+    rdfs:label "Mindfulness-based cognitive therapy"@en ;
+    :therapyType "psychotherapy"^^xsd:string ;
+    :usedFor :MajorDepressiveDisorder, :AnxietyDisorder .
+
+:Psychoeducation rdf:type :Therapy ;
+    rdfs:label "Psychoeducation"@en ;
+    :therapyType "supportive therapy"^^xsd:string ;
+    :usedFor :BipolarDisorder .
+
+:MoodStabilizer rdf:type :MedicationClass ;
+    rdfs:label "Mood stabilizer"@en .
+
+:Escitalopram rdf:type :Medication ;
+    rdfs:label "Escitalopram"@en ;
+    :belongsToClass :SelectiveSerotoninReuptakeInhibitor ;
+    :usedFor :Agoraphobia, :SocialAnxietyDisorder .
+
+:SocialWorker rdf:type :Specialist ;
+    rdfs:label "Social worker"@en .
+
+:Dizziness rdf:type :Symptom ; rdfs:label "Dizziness"@en .
+:Nausea rdf:type :Symptom ; rdfs:label "Nausea"@en .
+:MoodSwing rdf:type :Symptom ; rdfs:label "Mood swing"@en .

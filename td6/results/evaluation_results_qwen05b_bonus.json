@@ -1,0 +1,205 @@
+[
+  {
+    "id": "q1",
+    "question": "Which disorders are treated by fluoxetine?",
+    "expected_contains": [
+      "MajorDepressiveDisorder"
+    ],
+    "gold_rows": [
+      [
+        "http://example.org/mental-health/MajorDepressiveDisorder"
+      ]
+    ],
+    "baseline_answer": "Fluoxetine is primarily used to treat selective serotonin reuptake inhibitors (SSRIs) such as sertraline, paroxetine, and citalopram. It is not specifically indicated for treating other types of depression or anxiety disorders. If you're experiencing symptoms related to these drugs, please consult a healthcare professional.",
+    "sparql_query": "PREFIX : <http://example.org/mental-health/>\n\nSELECT ?treatment\nWHERE {\n  :SocialAnxietyDisorder :treatedBy ?treatment.\n}",
+    "rag_rows": [
+      [
+        "http://example.org/mental-health/CognitiveBehavioralTherapy"
+      ],
+      [
+        "http://example.org/mental-health/Sertraline"
+      ]
+    ],
+    "rag_error": null,
+    "repaired": false,
+    "baseline_correct": false,
+    "rag_correct": false
+  },
+  {
+    "id": "q2",
+    "question": "What symptoms are associated with agoraphobia?",
+    "expected_contains": [
+      "PanicAttack",
+      "AvoidanceBehavior",
+      "Dizziness",
+      "Nausea"
+    ],
+    "gold_rows": [
+      [
+        "http://example.org/mental-health/AvoidanceBehavior"
+      ],
+      [
+        "http://example.org/mental-health/Dizziness"
+      ],
+      [
+        "http://example.org/mental-health/Nausea"
+      ],
+      [
+        "http://example.org/mental-health/PanicAttack"
+      ]
+    ],
+    "baseline_answer": "Agoraphobia is characterized by intense fear of being in situations where one cannot leave. Some common symptoms include:\n\n1. Fear or anxiety during specific types of environments (e.g., crowded public places).\n2. Physical sensations such as palpitations, sweating, and rapid heart rate.\n3. Shivering or trembling when exposed to the situation.\n\nSome individuals may also experience hyperventilation attacks. However, it's important to note that agoraphobia can overlap with other anxiety disorders or be a characteristic symptom of specific phobias in certain cases. If you're unsure about your symptoms, consulting with a mental health professional is advisable.",
+    "sparql_query": "SELECT ?symptom\nWHERE {\n  :Agoraphobia :hasSymptom ?symptom.\n}",
+    "rag_rows": [
+      [
+        "http://example.org/mental-health/AvoidanceBehavior"
+      ],
+      [
+        "http://example.org/mental-health/Dizziness"
+      ],
+      [
+        "http://example.org/mental-health/Nausea"
+      ],
+      [
+        "http://example.org/mental-health/PanicAttack"
+      ]
+    ],
+    "rag_error": null,
+    "repaired": false,
+    "baseline_correct": false,
+    "rag_correct": true
+  },
+  {
+    "id": "q3",
+    "question": "Which therapies are used for social anxiety disorder?",
+    "expected_contains": [
+      "CognitiveBehavioralTherapy",
+      "Sertraline"
+    ],
+    "gold_rows": [
+      [
+        "http://example.org/mental-health/CognitiveBehavioralTherapy"
+      ],
+      [
+        "http://example.org/mental-health/Sertraline"
+      ]
+    ],
+    "baseline_answer": "Social anxiety disorder (SAD) is often treated with cognitive-behavioral therapy (CBT), exposure therapy, and medication. CBT helps individuals identify and challenge negative thought patterns that contribute to their anxiety. Exposure therapy involves gradually confronting fears and anxieties through controlled activities such as role-playing or gradual exposure to the feared situation. Medications like SSRIs can also be used to address underlying mental health issues contributing to SAD.",
+    "sparql_query": "PREFIX : <http://example.org/mental-health/>\nSELECT ?therapy\nWHERE {\n  :SocialAnxietyDisorder :usedFor ?therapy.\n}",
+    "rag_rows": [],
+    "rag_error": null,
+    "repaired": true,
+    "baseline_correct": false,
+    "rag_correct": false
+  },
+  {
+    "id": "q4",
+    "question": "Which disorders are managed by psychiatrists?",
+    "expected_contains": [
+      "MajorDepressiveDisorder",
+      "BipolarDisorder",
+      "ObsessiveCompulsiveDisorder"
+    ],
+    "gold_rows": [
+      [
+        "http://example.org/mental-health/Agoraphobia"
+      ],
+      [
+        "http://example.org/mental-health/SocialAnxietyDisorder"
+      ],
+      [
+        "http://example.org/mental-health/GeneralizedAnxietyDisorder"
+      ],
+      [
+        "http://example.org/mental-health/PanicDisorder"
+      ],
+      [
+        "http://example.org/mental-health/BipolarDisorder"
+      ],
+      [
+        "http://example.org/mental-health/ObsessiveCompulsiveDisorder"
+      ],
+      [
+        "http://example.org/mental-health/PostTraumaticStressDisorder"
+      ],
+      [
+        "http://example.org/mental-health/MajorDepressiveDisorder"
+      ],
+      [
+        "http://example.org/mental-health/AnxietyDisorder"
+      ]
+    ],
+    "baseline_answer": "The main disorders managed by psychiatrists include schizophrenia, bipolar disorder, major depressive disorder, and personality disorders.",
+    "sparql_query": "PREFIX : <http://example.org/mental-health/>\n\nSELECT ?disorder\nWHERE {\n  ?disorder :managedBy :Psychiatrist.\n}",
+    "rag_rows": [
+      [
+        "http://example.org/mental-health/Agoraphobia"
+      ],
+      [
+        "http://example.org/mental-health/SocialAnxietyDisorder"
+      ],
+      [
+        "http://example.org/mental-health/GeneralizedAnxietyDisorder"
+      ],
+      [
+        "http://example.org/mental-health/PanicDisorder"
+      ],
+      [
+        "http://example.org/mental-health/BipolarDisorder"
+      ],
+      [
+        "http://example.org/mental-health/ObsessiveCompulsiveDisorder"
+      ],
+      [
+        "http://example.org/mental-health/PostTraumaticStressDisorder"
+      ],
+      [
+        "http://example.org/mental-health/MajorDepressiveDisorder"
+      ],
+      [
+        "http://example.org/mental-health/AnxietyDisorder"
+      ]
+    ],
+    "rag_error": null,
+    "repaired": false,
+    "baseline_correct": false,
+    "rag_correct": true
+  },
+  {
+    "id": "q5",
+    "question": "Which medications belong to the class SelectiveSerotoninReuptakeInhibitor?",
+    "expected_contains": [
+      "Fluoxetine",
+      "Sertraline",
+      "Escitalopram"
+    ],
+    "gold_rows": [
+      [
+        "http://example.org/mental-health/Escitalopram"
+      ],
+      [
+        "http://example.org/mental-health/Sertraline"
+      ],
+      [
+        "http://example.org/mental-health/Fluoxetine"
+      ]
+    ],
+    "baseline_answer": "Selective Serotonin Reuptake Inhibitors (SSRIs) belong to the class of medications known as selective serotonin reuptake inhibitors. These drugs work by increasing the activity of nerve cells, which helps with mood stabilization and is used to treat conditions such as depression, anxiety disorders, obsessive-compulsive disorder, certain types of schizophrenia, post-traumatic stress disorder, panic attacks, and bipolar disorder.",
+    "sparql_query": "SELECT ?medication WHERE {\n  ?medication :belongsToClass :SelectiveSerotoninReuptakeInhibitor .\n}",
+    "rag_rows": [
+      [
+        "http://example.org/mental-health/Escitalopram"
+      ],
+      [
+        "http://example.org/mental-health/Sertraline"
+      ],
+      [
+        "http://example.org/mental-health/Fluoxetine"
+      ]
+    ],
+    "rag_error": null,
+    "repaired": false,
+    "baseline_correct": false,
+    "rag_correct": true
+  }
+]

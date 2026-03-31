@@ -1,0 +1,33 @@
+[
+  {
+    "id": "q1",
+    "question": "Which disorders are treated by fluoxetine?",
+    "expected_contains": ["MajorDepressiveDisorder"],
+    "gold_sparql": "PREFIX : <http://example.org/mental-health/>\nSELECT ?disorder WHERE {\n  ?disorder :treatedBy :Fluoxetine .\n}"
+  },
+  {
+    "id": "q2",
+    "question": "What symptoms are associated with agoraphobia?",
+    "expected_contains": ["PanicAttack", "AvoidanceBehavior", "Dizziness", "Nausea"],
+    "gold_sparql": "PREFIX : <http://example.org/mental-health/>\nSELECT ?symptom WHERE {\n  :Agoraphobia :hasSymptom ?symptom .\n}"
+  },
+  {
+    "id": "q3",
+    "question": "Which therapies are used for social anxiety disorder?",
+    "expected_contains": ["CognitiveBehavioralTherapy", "Sertraline"],
+    "gold_sparql": "PREFIX : <http://example.org/mental-health/>\nSELECT ?treatment WHERE {\n  :SocialAnxietyDisorder :treatedBy ?treatment .\n}"
+  },
+  {
+    "id": "q4",
+    "question": "Which disorders are managed by psychiatrists?",
+    "expected_contains": ["MajorDepressiveDisorder", "BipolarDisorder", "ObsessiveCompulsiveDisorder"]
+    ,
+    "gold_sparql": "PREFIX : <http://example.org/mental-health/>\nSELECT ?disorder WHERE {\n  ?disorder :managedBy :Psychiatrist .\n}"
+  },
+  {
+    "id": "q5",
+    "question": "Which medications belong to the class SelectiveSerotoninReuptakeInhibitor?",
+    "expected_contains": ["Fluoxetine", "Sertraline", "Escitalopram"],
+    "gold_sparql": "PREFIX : <http://example.org/mental-health/>\nSELECT ?medication WHERE {\n  ?medication :belongsToClass :SelectiveSerotoninReuptakeInhibitor .\n}"
+  }
+]

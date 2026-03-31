@@ -1,0 +1,13 @@
+Relation behavior analysis
+
+Symmetric relation candidate: owl:sameAs (count=0).
+Observed reciprocal owl:sameAs pairs: 0.
+Inverse relation pair candidate: treatedBy / usedFor.
+Observed inverse-compatible pairs in the private KB: 17.
+Composition-like pattern candidate: treatedBy + belongsToClass -> class-level treatment semantics.
+
+Best observed model by MRR in this lab: TransE on dataset 20000.
+Interpretation:
+- TransE performed best on this project despite the course expectation that ComplEx can better capture asymmetric patterns.
+- A plausible explanation is the amount of noise and heterogeneity in the expanded graph, which may favor the simpler translational geometry on the 20k subset.
+- ComplEx remains theoretically better suited for asymmetric or inverse-style patterns, but this advantage did not dominate empirically here.

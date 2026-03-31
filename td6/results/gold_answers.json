@@ -1,0 +1,89 @@
+[
+  {
+    "id": "q1",
+    "question": "Which disorders are treated by fluoxetine?",
+    "gold_rows": [
+      [
+        "http://example.org/mental-health/MajorDepressiveDisorder"
+      ]
+    ]
+  },
+  {
+    "id": "q2",
+    "question": "What symptoms are associated with agoraphobia?",
+    "gold_rows": [
+      [
+        "http://example.org/mental-health/AvoidanceBehavior"
+      ],
+      [
+        "http://example.org/mental-health/Dizziness"
+      ],
+      [
+        "http://example.org/mental-health/Nausea"
+      ],
+      [
+        "http://example.org/mental-health/PanicAttack"
+      ]
+    ]
+  },
+  {
+    "id": "q3",
+    "question": "Which therapies are used for social anxiety disorder?",
+    "gold_rows": [
+      [
+        "http://example.org/mental-health/CognitiveBehavioralTherapy"
+      ],
+      [
+        "http://example.org/mental-health/Sertraline"
+      ]
+    ]
+  },
+  {
+    "id": "q4",
+    "question": "Which disorders are managed by psychiatrists?",
+    "gold_rows": [
+      [
+        "http://example.org/mental-health/Agoraphobia"
+      ],
+      [
+        "http://example.org/mental-health/SocialAnxietyDisorder"
+      ],
+      [
+        "http://example.org/mental-health/GeneralizedAnxietyDisorder"
+      ],
+      [
+        "http://example.org/mental-health/PanicDisorder"
+      ],
+      [
+        "http://example.org/mental-health/BipolarDisorder"
+      ],
+      [
+        "http://example.org/mental-health/ObsessiveCompulsiveDisorder"
+      ],
+      [
+        "http://example.org/mental-health/PostTraumaticStressDisorder"
+      ],
+      [
+        "http://example.org/mental-health/MajorDepressiveDisorder"
+      ],
+      [
+        "http://example.org/mental-health/AnxietyDisorder"
+      ]
+    ]
+  },
+  {
+    "id": "q5",
+    "question": "Which medications belong to the class SelectiveSerotoninReuptakeInhibitor?",
+    "gold_rows": [
+      [
+        "http://example.org/mental-health/Escitalopram"
+      ],
+      [
+        "http://example.org/mental-health/Sertraline"
+      ],
+      [
+        "http://example.org/mental-health/Fluoxetine"
+      ]
+    ]
+  }
+]

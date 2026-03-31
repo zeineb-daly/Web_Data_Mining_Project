@@ -1,0 +1,30 @@
+Data preparation for KGE
+Input file: C:\Users\Msi\OneDrive\Bureau\4A_ESILV\web_data_mining\TD4(projet)\expanded\final_kb_kge_ready.nt
+Triples after cleaning: 58549
+Entities after cleaning: 25260
+Relations after cleaning: 200
+Train triples: 46839
+Validation triples: 5855
+Test triples: 5855
+
+Top 20 original relations by frequency:
+- http://www.wikidata.org/prop/direct/P769: 7325
+- http://www.wikidata.org/prop/direct/P279: 5411
+- http://www.wikidata.org/prop/direct/P780: 4178
+- http://www.wikidata.org/prop/direct/P2175: 3870
+- http://www.wikidata.org/prop/direct/P703: 3204
+- http://www.wikidata.org/prop/direct/P1050: 3180
+- http://www.wikidata.org/prop/direct/P101: 2720
+- http://www.wikidata.org/prop/direct/P31: 2493
+- http://www.wikidata.org/prop/direct/P2176: 2492
+- http://www.wikidata.org/prop/direct/P2868: 2283
+- http://www.wikidata.org/prop/direct/P921: 1680
+- http://www.wikidata.org/prop/direct/P1995: 1433
+- http://www.wikidata.org/prop/direct/P129: 1327
+- http://www.wikidata.org/prop/direct/P2293: 1293
+- http://www.wikidata.org/prop/direct/P1343: 1282
+- http://www.wikidata.org/prop/direct/P3780: 1045
+- http://www.wikidata.org/prop/direct/P689: 939
+- http://www.wikidata.org/prop/direct/P527: 839
+- http://www.wikidata.org/prop/direct/P2239: 797
+- http://www.wikidata.org/prop/direct/P366: 793

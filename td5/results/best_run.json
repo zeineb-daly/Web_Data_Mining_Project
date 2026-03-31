@@ -1,0 +1,21 @@
+{
+  "model": "TransE",
+  "dataset_size": "20000",
+  "embedding_dim": 100,
+  "learning_rate": 0.001,
+  "batch_size": 1024,
+  "num_epochs": 20,
+  "negative_sampler": "basic",
+  "num_negs_per_pos": 1,
+  "triples": 20000,
+  "train_triples": 16000,
+  "valid_triples": 2000,
+  "test_triples": 2000,
+  "mrr_both": 0.0017566807800903916,
+  "hits1_both": 0.001,
+  "hits3_both": 0.001,
+  "hits10_both": 0.0015,
+  "mrr_head": 0.001623982796445489,
+  "mrr_tail": 0.0018893788801506162,
+  "run_dir": "C:\\Users\\Msi\\OneDrive\\Bureau\\4A_ESILV\\web_data_mining\\TD4(projet)\\TD5(projet)\\models\\TransE_20000"
+}

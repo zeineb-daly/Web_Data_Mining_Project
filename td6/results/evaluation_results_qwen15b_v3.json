@@ -1,0 +1,198 @@
+[
+  {
+    "id": "q1",
+    "question": "Which disorders are treated by fluoxetine?",
+    "expected_contains": [
+      "MajorDepressiveDisorder"
+    ],
+    "gold_rows": [
+      [
+        "http://example.org/mental-health/MajorDepressiveDisorder"
+      ]
+    ],
+    "baseline_answer": "Fluoxetine is primarily used to treat:\n\n1. Depression\n2. Bulimia nervosa\n3. Obsessive-Compulsive Disorder (OCD)",
+    "sparql_query": "PREFIX : <http://example.org/mental-health/>\n\nSELECT ?disorder WHERE {\n  wd:Q18597234 :treatedBy ?medication .\n}",
+    "rag_rows": [],
+    "rag_error": null,
+    "repaired": true,
+    "baseline_correct": false,
+    "rag_correct": false
+  },
+  {
+    "id": "q2",
+    "question": "What symptoms are associated with agoraphobia?",
+    "expected_contains": [
+      "PanicAttack",
+      "AvoidanceBehavior",
+      "Dizziness",
+      "Nausea"
+    ],
+    "gold_rows": [
+      [
+        "http://example.org/mental-health/AvoidanceBehavior"
+      ],
+      [
+        "http://example.org/mental-health/Dizziness"
+      ],
+      [
+        "http://example.org/mental-health/Nausea"
+      ],
+      [
+        "http://example.org/mental-health/PanicAttack"
+      ]
+    ],
+    "baseline_answer": "Symptoms of agoraphobia include fear of open spaces or being in situations where escape might be difficult. This phobia often involves avoidance of crowded places or public events, leading to social isolation.",
+    "sparql_query": "PREFIX : <http://example.org/mental-health/>\n\nSELECT ?symptom\nWHERE {\n  :Agoraphobia :hasSymptom ?symptom .\n}",
+    "rag_rows": [
+      [
+        "http://example.org/mental-health/AvoidanceBehavior"
+      ],
+      [
+        "http://example.org/mental-health/Dizziness"
+      ],
+      [
+        "http://example.org/mental-health/Nausea"
+      ],
+      [
+        "http://example.org/mental-health/PanicAttack"
+      ]
+    ],
+    "rag_error": null,
+    "repaired": false,
+    "baseline_correct": false,
+    "rag_correct": true
+  },
+  {
+    "id": "q3",
+    "question": "Which therapies are used for social anxiety disorder?",
+    "expected_contains": [
+      "CognitiveBehavioralTherapy",
+      "Sertraline"
+    ],
+    "gold_rows": [
+      [
+        "http://example.org/mental-health/CognitiveBehavioralTherapy"
+      ],
+      [
+        "http://example.org/mental-health/Sertraline"
+      ]
+    ],
+    "baseline_answer": "Cognitive-behavioral therapy (CBT) is commonly used to treat social anxiety disorder. Other types of therapies include exposure therapy and psychodynamic therapy.",
+    "sparql_query": "PREFIX : <http://example.org/mental-health/>\n\nSELECT ?therapy WHERE {\n  :SocialAnxietyDisorder :managedBy ?therapist ;\n                        :usedFor ?therapy .\n}",
+    "rag_rows": [],
+    "rag_error": null,
+    "repaired": true,
+    "baseline_correct": false,
+    "rag_correct": false
+  },
+  {
+    "id": "q4",
+    "question": "Which disorders are managed by psychiatrists?",
+    "expected_contains": [
+      "MajorDepressiveDisorder",
+      "BipolarDisorder",
+      "ObsessiveCompulsiveDisorder"
+    ],
+    "gold_rows": [
+      [
+        "http://example.org/mental-health/Agoraphobia"
+      ],
+      [
+        "http://example.org/mental-health/SocialAnxietyDisorder"
+      ],
+      [
+        "http://example.org/mental-health/GeneralizedAnxietyDisorder"
+      ],
+      [
+        "http://example.org/mental-health/PanicDisorder"
+      ],
+      [
+        "http://example.org/mental-health/BipolarDisorder"
+      ],
+      [
+        "http://example.org/mental-health/ObsessiveCompulsiveDisorder"
+      ],
+      [
+        "http://example.org/mental-health/PostTraumaticStressDisorder"
+      ],
+      [
+        "http://example.org/mental-health/MajorDepressiveDisorder"
+      ],
+      [
+        "http://example.org/mental-health/AnxietyDisorder"
+      ]
+    ],
+    "baseline_answer": "Psychiatry focuses on diagnosing and treating mental health conditions like depression, anxiety, eating disorders, schizophrenia, bipolar disorder, personality disorders, and other psychiatric issues. Psychiatrists use medications and psychotherapy to help their patients manage these disorders effectively.",
+    "sparql_query": "PREFIX : <http://example.org/mental-health/>\n\nSELECT ?disorder WHERE {\n  ?disorder :managedBy :Psychiatrist .\n}",
+    "rag_rows": [
+      [
+        "http://example.org/mental-health/Agoraphobia"
+      ],
+      [
+        "http://example.org/mental-health/SocialAnxietyDisorder"
+      ],
+      [
+        "http://example.org/mental-health/GeneralizedAnxietyDisorder"
+      ],
+      [
+        "http://example.org/mental-health/PanicDisorder"
+      ],
+      [
+        "http://example.org/mental-health/BipolarDisorder"
+      ],
+      [
+        "http://example.org/mental-health/ObsessiveCompulsiveDisorder"
+      ],
+      [
+        "http://example.org/mental-health/PostTraumaticStressDisorder"
+      ],
+      [
+        "http://example.org/mental-health/MajorDepressiveDisorder"
+      ],
+      [
+        "http://example.org/mental-health/AnxietyDisorder"
+      ]
+    ],
+    "rag_error": null,
+    "repaired": false,
+    "baseline_correct": false,
+    "rag_correct": true
+  },
+  {
+    "id": "q5",
+    "question": "Which medications belong to the class SelectiveSerotoninReuptakeInhibitor?",
+    "expected_contains": [
+      "Fluoxetine",
+      "Sertraline",
+      "Escitalopram"
+    ],
+    "gold_rows": [
+      [
+        "http://example.org/mental-health/Escitalopram"
+      ],
+      [
+        "http://example.org/mental-health/Sertraline"
+      ],
+      [
+        "http://example.org/mental-health/Fluoxetine"
+      ]
+    ],
+    "baseline_answer": "Selective Serotonin Reuptake Inhibitors (SSRIs) include fluoxetine, paroxetine, citalopram, escitalopram, and sertraline. These are commonly used antidepressants that selectively inhibit serotonin reuptake to treat various conditions including depression.",
+    "sparql_query": "PREFIX : <http://example.org/mental-health/>\n\nSELECT ?medication WHERE {\n  ?medication :belongsToClass :SelectiveSerotoninReuptakeInhibitor .\n}",
+    "rag_rows": [
+      [
+        "http://example.org/mental-health/Escitalopram"
+      ],
+      [
+        "http://example.org/mental-health/Sertraline"
+      ],
+      [
+        "http://example.org/mental-health/Fluoxetine"
+      ]
+    ],
+    "rag_error": null,
+    "repaired": false,
+    "baseline_correct": true,
+    "rag_correct": true
+  }
+]

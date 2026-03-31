@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <style>
+    #vis.vega-embed {
+      width: 100%;
+      display: flex;
+    }
+
+    #vis.vega-embed details,
+    #vis.vega-embed details summary {
+      position: relative;
+    }
+  </style>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega@6"></script>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega-lite@6.1.0"></script>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega-embed@7"></script>
+</head>
+<body>
+  <div id="vis"></div>
+  <script>
+    (function(vegaEmbed) {
+      var spec = {"config": {"view": {"continuousWidth": 300, "continuousHeight": 300}}, "data": {"values": [{"model": "qwen05b_bonus", "question": "q1", "rag_correct": 0}, {"model": "qwen05b_bonus", "question": "q2", "rag_correct": 1}, {"model": "qwen05b_bonus", "question": "q3", "rag_correct": 0}, {"model": "qwen05b_bonus", "question": "q4", "rag_correct": 1}, {"model": "qwen05b_bonus", "question": "q5", "rag_correct": 1}, {"model": "qwen15b", "question": "q1", "rag_correct": 0}, {"model": "qwen15b", "question": "q2", "rag_correct": 1}, {"model": "qwen15b", "question": "q3", "rag_correct": 0}, {"model": "qwen15b", "question": "q4", "rag_correct": 0}, {"model": "qwen15b", "question": "q5", "rag_correct": 0}, {"model": "qwen15b_v2", "question": "q1", "rag_correct": 0}, {"model": "qwen15b_v2", "question": "q2", "rag_correct": 1}, {"model": "qwen15b_v2", "question": "q3", "rag_correct": 0}, {"model": "qwen15b_v2", "question": "q4", "rag_correct": 1}, {"model": "qwen15b_v2", "question": "q5", "rag_correct": 1}, {"model": "qwen15b_v3", "question": "q1", "rag_correct": 0}, {"model": "qwen15b_v3", "question": "q2", "rag_correct": 1}, {"model": "qwen15b_v3", "question": "q3", "rag_correct": 0}, {"model": "qwen15b_v3", "question": "q4", "rag_correct": 1}, {"model": "qwen15b_v3", "question": "q5", "rag_correct": 1}]}, "mark": {"type": "rect"}, "encoding": {"color": {"field": "rag_correct", "scale": {"domain": [0, 1], "range": ["#f4a261", "#2a9d8f"]}, "title": "RAG correct", "type": "quantitative"}, "tooltip": [{"field": "model", "type": "nominal"}, {"field": "question", "type": "nominal"}, {"field": "rag_correct", "type": "quantitative"}], "x": {"field": "question", "title": "Question", "type": "nominal"}, "y": {"field": "model", "title": "Modele", "type": "nominal"}}, "height": 220, "title": "Succes du RAG par question et par modele", "width": 700, "$schema": "https://vega.github.io/schema/vega-lite/v6.1.0.json"};
+      var embedOpt = {"mode": "vega-lite"};
+
+      function showError(el, error){
+          el.innerHTML = ('<div style="color:red;">'
+                          + '<p>JavaScript Error: ' + error.message + '</p>'
+                          + "<p>This usually means there's a typo in your chart specification. "
+                          + "See the javascript console for the full traceback.</p>"
+                          + '</div>');
+          throw error;
+      }
+      const el = document.getElementById('vis');
+      vegaEmbed("#vis", spec, embedOpt)
+        .catch(error => showError(el, error));
+    })(vegaEmbed);
+
+  </script>
+</body>
+</html>

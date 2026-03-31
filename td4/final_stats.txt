@@ -1,0 +1,7 @@
+TD4 strict graph (top 200 relations)
+Input graph: C:\Users\Msi\OneDrive\Bureau\4A_ESILV\web_data_mining\TD4(projet)\expanded\final_kb.ttl
+Triples: 104066
+Entities: 25282
+Relations: 200
+TTL output: C:\Users\Msi\OneDrive\Bureau\4A_ESILV\web_data_mining\TD4(projet)\expanded\final_kb_strict_200.ttl
+NT output: C:\Users\Msi\OneDrive\Bureau\4A_ESILV\web_data_mining\TD4(projet)\expanded\final_kb_strict_200.nt

@@ -1,0 +1,26 @@
+private_entity,label,entity_type,wikidata_uri,wikidata_id,confidence,status,notes
+http://example.org/mental-health/AnxietyDisorder,Anxiety disorder,PsychologicalDisorder,https://www.wikidata.org/wiki/Q544006,Q544006,0.99,validated,manual exact label and matching disorder description
+http://example.org/mental-health/MajorDepressiveDisorder,Major depressive disorder,PsychologicalDisorder,https://www.wikidata.org/wiki/Q42844,Q42844,0.99,validated,manual exact label and matching disorder description
+http://example.org/mental-health/ObsessiveCompulsiveDisorder,Obsessive-compulsive disorder,PsychologicalDisorder,https://www.wikidata.org/wiki/Q178190,Q178190,0.99,validated,manual exact label and matching disorder description
+http://example.org/mental-health/PostTraumaticStressDisorder,Post-traumatic stress disorder,PsychologicalDisorder,https://www.wikidata.org/wiki/Q202387,Q202387,0.99,validated,manual exact label and matching disorder description
+http://example.org/mental-health/SocialAnxietyDisorder,Social anxiety disorder,PsychologicalDisorder,https://www.wikidata.org/wiki/Q281928,Q281928,0.98,validated,manual exact label and matching disorder description
+http://example.org/mental-health/SpecificPhobia,Specific phobia,PsychologicalDisorder,https://www.wikidata.org/wiki/Q2015728,Q2015728,0.98,validated,manual exact label and matching disorder description
+http://example.org/mental-health/PanicDisorder,Panic disorder,PsychologicalDisorder,https://www.wikidata.org/wiki/Q741713,Q741713,0.99,validated,manual exact label and matching disorder description
+http://example.org/mental-health/GeneralizedAnxietyDisorder,Generalized anxiety disorder,PsychologicalDisorder,https://www.wikidata.org/wiki/Q845224,Q845224,0.99,validated,manual exact label and matching disorder description
+http://example.org/mental-health/Agoraphobia,Agoraphobia,PsychologicalDisorder,https://www.wikidata.org/wiki/Q174589,Q174589,0.99,validated,manual exact label and matching disorder description
+http://example.org/mental-health/BipolarDisorder,Bipolar disorder,PsychologicalDisorder,https://www.wikidata.org/wiki/Q131755,Q131755,0.99,validated,manual exact label and matching disorder description
+http://example.org/mental-health/CognitiveBehavioralTherapy,Cognitive behavioral therapy,Therapy,https://www.wikidata.org/wiki/Q1147152,Q1147152,0.98,validated,top Wikidata candidate with exact label and psychotherapy description
+http://example.org/mental-health/ExposureTherapy,Exposure therapy,Therapy,https://www.wikidata.org/wiki/Q446198,Q446198,0.98,validated,top Wikidata candidate with exact label and anxiety-treatment description
+http://example.org/mental-health/InterpersonalTherapy,Interpersonal therapy,Therapy,https://www.wikidata.org/wiki/Q1707774,Q1707774,0.90,validated,aligned to interpersonal psychotherapy as closest therapeutic equivalent
+http://example.org/mental-health/EyeMovementDesensitizationAndReprocessing,Eye movement desensitization and reprocessing,Therapy,https://www.wikidata.org/wiki/Q1385716,Q1385716,0.98,validated,top Wikidata candidate with exact label and psychotherapy description
+http://example.org/mental-health/Fluoxetine,Fluoxetine,Medication,https://www.wikidata.org/wiki/Q422244,Q422244,0.99,validated,exact medication match
+http://example.org/mental-health/Sertraline,Sertraline,Medication,https://www.wikidata.org/wiki/Q407617,Q407617,0.99,validated,exact medication match
+http://example.org/mental-health/Buspirone,Buspirone,Medication,https://www.wikidata.org/wiki/Q412194,Q412194,0.99,validated,exact medication match
+http://example.org/mental-health/Escitalopram,Escitalopram,Medication,https://www.wikidata.org/wiki/Q423757,Q423757,0.99,validated,exact medication match
+http://example.org/mental-health/Psychiatrist,Psychiatrist,Specialist,https://www.wikidata.org/wiki/Q211346,Q211346,0.99,validated,top Wikidata candidate with exact profession meaning
+http://example.org/mental-health/ClinicalPsychologist,Clinical psychologist,Specialist,https://www.wikidata.org/wiki/Q1113899,Q1113899,0.99,validated,top Wikidata candidate with exact profession meaning
+http://example.org/mental-health/SocialWorker,Social worker,Specialist,https://www.wikidata.org/wiki/Q7019111,Q7019111,0.95,validated,top candidate for the profession/social-work practitioner
+http://example.org/mental-health/SelectiveSerotoninReuptakeInhibitor,Selective serotonin reuptake inhibitor,MedicationClass,https://www.wikidata.org/wiki/Q334477,Q334477,0.99,validated,top candidate with exact drug-class meaning
+http://example.org/mental-health/MoodStabilizer,Mood stabilizer,MedicationClass,https://www.wikidata.org/wiki/Q2622367,Q2622367,0.99,validated,top candidate with exact medication-class meaning
+http://example.org/mental-health/Psychoeducation,Psychoeducation,Therapy,https://www.wikidata.org/wiki/Q2115980,Q2115980,0.95,validated,top candidate with matching educational-treatment meaning
+http://example.org/mental-health/TraumaTherapist,Trauma therapist,Specialist,https://www.wikidata.org/wiki/Q107438841,Q107438841,0.75,validated,exact label but sparse Wikidata description so kept with lower confidence

@@ -1,0 +1,54 @@
+@prefix : <http://example.org/mental-health/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+
+:MentalHealthOntology rdf:type owl:Ontology ;
+    rdfs:label "Mental health ontology"@en .
+
+:PsychologicalDisorder rdf:type owl:Class ;
+    rdfs:label "Psychological disorder"@en .
+
+:Therapy rdf:type owl:Class ;
+    rdfs:label "Therapy"@en .
+
+:Medication rdf:type owl:Class ;
+    rdfs:label "Medication"@en .
+
+:MedicationClass rdf:type owl:Class ;
+    rdfs:label "Medication class"@en .
+
+:Symptom rdf:type owl:Class ;
+    rdfs:label "Symptom"@en .
+
+:Specialist rdf:type owl:Class ;
+    rdfs:label "Specialist"@en .
+
+:hasSymptom rdf:type owl:ObjectProperty ;
+    rdfs:domain :PsychologicalDisorder ;
+    rdfs:range :Symptom ;
+    rdfs:label "has symptom"@en .
+
+:treatedBy rdf:type owl:ObjectProperty ;
+    rdfs:domain :PsychologicalDisorder ;
+    rdfs:range owl:Thing ;
+    rdfs:label "treated by"@en .
+
+:managedBy rdf:type owl:ObjectProperty ;
+    rdfs:domain :PsychologicalDisorder ;
+    rdfs:range :Specialist ;
+    rdfs:label "managed by"@en .
+
+:usedFor rdf:type owl:ObjectProperty ;
+    rdfs:domain owl:Thing ;
+    rdfs:range :PsychologicalDisorder ;
+    rdfs:label "used for"@en .
+
+:belongsToClass rdf:type owl:ObjectProperty ;
+    rdfs:domain :Medication ;
+    rdfs:range :MedicationClass ;
+    rdfs:label "belongs to class"@en .
+
+:therapyType rdf:type owl:DatatypeProperty ;
+    rdfs:domain :Therapy ;
+    rdfs:label "therapy type"@en .

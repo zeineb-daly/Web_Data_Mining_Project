@@ -1,0 +1,5 @@
+Model: qwen2.5:1.5b
+Questions: 5
+Baseline correct: 1
+RAG correct: 3
+Repaired queries: 2

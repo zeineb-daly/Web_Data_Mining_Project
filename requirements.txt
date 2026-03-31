@@ -1,0 +1,6 @@
+rdflib>=7.0
+requests>=2.31
+owlready2>=0.46
+pykeen>=1.11
+streamlit>=1.55
+altair>=6.0

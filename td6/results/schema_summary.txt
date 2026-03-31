@@ -1,0 +1,255 @@
+PREFIX brick: <https://brickschema.org/schema/Brick#>
+PREFIX csvw: <http://www.w3.org/ns/csvw#>
+PREFIX dc: <http://purl.org/dc/elements/1.1/>
+PREFIX dcam: <http://purl.org/dc/dcam/>
+PREFIX dcat: <http://www.w3.org/ns/dcat#>
+PREFIX dcmitype: <http://purl.org/dc/dcmitype/>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX doap: <http://usefulinc.com/ns/doap#>
+PREFIX foaf: <http://xmlns.com/foaf/0.1/>
+PREFIX geo: <http://www.opengis.net/ont/geosparql#>
+PREFIX ns1: <http://schema.org/>
+PREFIX odrl: <http://www.w3.org/ns/odrl/2/>
+PREFIX org: <http://www.w3.org/ns/org#>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX prof: <http://www.w3.org/ns/dx/prof/>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+PREFIX qb: <http://purl.org/linked-data/cube#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX schema: <https://schema.org/>
+PREFIX sh: <http://www.w3.org/ns/shacl#>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX sosa: <http://www.w3.org/ns/sosa/>
+PREFIX ssn: <http://www.w3.org/ns/ssn/>
+PREFIX time: <http://www.w3.org/2006/time#>
+PREFIX vann: <http://purl.org/vocab/vann/>
+PREFIX void: <http://rdfs.org/ns/void#>
+PREFIX wd: <http://www.wikidata.org/entity/>
+PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+PREFIX wgs: <https://www.w3.org/2003/01/geo/wgs84_pos#>
+PREFIX xml: <http://www.w3.org/XML/1998/namespace>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+        # Project focus
+        The main project namespace is http://example.org/mental-health/
+
+        # Important project predicates
+        - http://www.wikidata.org/prop/direct/P769 (161) [local name: P769]
+- http://www.wikidata.org/prop/direct/P2176 (135) [local name: P2176]
+- http://www.wikidata.org/prop/direct/P2293 (81) [local name: P2293]
+- http://www.w3.org/2000/01/rdf-schema#label (65) [local name: label]
+- http://www.w3.org/1999/02/22-rdf-syntax-ns#type (65) [local name: type]
+- http://www.wikidata.org/prop/direct/P279 (59) [local name: P279]
+- http://www.wikidata.org/prop/direct/P2175 (41) [local name: P2175]
+- http://example.org/mental-health/hasSymptom (38) [local name: hasSymptom]
+- http://www.wikidata.org/prop/direct/P31 (31) [local name: P31]
+- http://www.wikidata.org/prop/direct/P780 (27) [local name: P780]
+- http://www.w3.org/2002/07/owl#sameAs (25) [local name: sameAs]
+- http://example.org/mental-health/treatedBy (20) [local name: treatedBy]
+- http://www.wikidata.org/prop/direct/P1995 (20) [local name: P1995]
+- http://example.org/mental-health/usedFor (20) [local name: usedFor]
+- http://example.org/mental-health/managedBy (18) [local name: managedBy]
+- http://www.wikidata.org/prop/direct/P1889 (16) [local name: P1889]
+- http://www.wikidata.org/prop/direct/P5008 (14) [local name: P5008]
+- http://www.wikidata.org/prop/direct/P924 (14) [local name: P924]
+- http://www.wikidata.org/prop/direct/P1343 (14) [local name: P1343]
+- http://www.wikidata.org/prop/direct/P910 (13) [local name: P910]
+- http://www.wikidata.org/prop/direct/P6104 (12) [local name: P6104]
+- http://www.wikidata.org/prop/direct/P828 (11) [local name: P828]
+- http://www.wikidata.org/prop/direct/P2868 (10) [local name: P2868]
+- http://www.wikidata.org/prop/direct/P3780 (10) [local name: P3780]
+- http://www.wikidata.org/prop/direct/P129 (9) [local name: P129]
+- http://example.org/mental-health/therapyType (8) [local name: therapyType]
+- http://www.wikidata.org/prop/direct/P3489 (8) [local name: P3489]
+- http://www.wikidata.org/prop/direct/P527 (8) [local name: P527]
+- http://www.wikidata.org/prop/direct/P460 (7) [local name: P460]
+- http://www.wikidata.org/prop/direct/P361 (6) [local name: P361]
+- http://www.w3.org/2000/01/rdf-schema#domain (6) [local name: domain]
+- http://www.wikidata.org/prop/direct/P366 (5) [local name: P366]
+- http://www.w3.org/2000/01/rdf-schema#range (5) [local name: range]
+- http://www.wikidata.org/prop/direct/P4968 (5) [local name: P4968]
+- http://www.wikidata.org/prop/direct/P3364 (4) [local name: P3364]
+- http://www.wikidata.org/prop/direct/P11738 (4) [local name: P11738]
+- http://www.wikidata.org/prop/direct/P425 (4) [local name: P425]
+- http://www.w3.org/2002/07/owl#equivalentProperty (3) [local name: equivalentProperty]
+- http://www.wikidata.org/prop/direct/P5642 (3) [local name: P5642]
+- http://www.wikidata.org/prop/direct/P1552 (3) [local name: P1552]
+
+        # Important project classes
+        - http://example.org/mental-health/Symptom (24) [local name: Symptom]
+- http://example.org/mental-health/PsychologicalDisorder (10) [local name: PsychologicalDisorder]
+- http://example.org/mental-health/Therapy (8) [local name: Therapy]
+- http://example.org/mental-health/Specialist (4) [local name: Specialist]
+- http://example.org/mental-health/Medication (4) [local name: Medication]
+- http://example.org/mental-health/MedicationClass (2) [local name: MedicationClass]
+
+        # Important project entities with labels
+        - http://example.org/mental-health/MentalHealthOntology -> Mental health ontology [local name: MentalHealthOntology]
+- http://example.org/mental-health/MindfulnessBasedCognitiveTherapy -> Mindfulness-based cognitive therapy [local name: MindfulnessBasedCognitiveTherapy]
+- http://example.org/mental-health/SocialWorker -> Social worker [local name: SocialWorker]
+- http://example.org/mental-health/belongsToClass -> belongs to class [local name: belongsToClass]
+- http://example.org/mental-health/hasSymptom -> has symptom [local name: hasSymptom]
+- http://example.org/mental-health/managedBy -> managed by [local name: managedBy]
+- http://example.org/mental-health/therapyType -> therapy type [local name: therapyType]
+- http://example.org/mental-health/treatedBy -> treated by [local name: treatedBy]
+- http://example.org/mental-health/usedFor -> used for [local name: usedFor]
+- http://example.org/mental-health/Anxiety -> Anxiety [local name: Anxiety]
+- http://example.org/mental-health/ChestPain -> Chest pain [local name: ChestPain]
+- http://example.org/mental-health/Compulsions -> Compulsions [local name: Compulsions]
+- http://example.org/mental-health/Dizziness -> Dizziness [local name: Dizziness]
+- http://example.org/mental-health/ExposureAndResponsePrevention -> Exposure and response prevention [local name: ExposureAndResponsePrevention]
+- http://example.org/mental-health/FearOfJudgment -> Fear of judgment [local name: FearOfJudgment]
+- http://example.org/mental-health/Flashbacks -> Flashbacks [local name: Flashbacks]
+- http://example.org/mental-health/Hypervigilance -> Hypervigilance [local name: Hypervigilance]
+- http://example.org/mental-health/IntenseFear -> Intense fear [local name: IntenseFear]
+- http://example.org/mental-health/InterpersonalTherapy -> Interpersonal therapy [local name: InterpersonalTherapy]
+- http://example.org/mental-health/LossOfInterest -> Loss of interest [local name: LossOfInterest]
+- http://example.org/mental-health/MoodSwing -> Mood swing [local name: MoodSwing]
+- http://example.org/mental-health/Nausea -> Nausea [local name: Nausea]
+- http://example.org/mental-health/Nightmares -> Nightmares [local name: Nightmares]
+- http://example.org/mental-health/Obsessions -> Obsessions [local name: Obsessions]
+- http://example.org/mental-health/PersistentSadness -> Persistent sadness [local name: PersistentSadness]
+- http://example.org/mental-health/Psychoeducation -> Psychoeducation [local name: Psychoeducation]
+- http://example.org/mental-health/Restlessness -> Restlessness [local name: Restlessness]
+- http://example.org/mental-health/ShortnessOfBreath -> Shortness of breath [local name: ShortnessOfBreath]
+- http://example.org/mental-health/SpecificPhobia -> Specific phobia [local name: SpecificPhobia]
+- http://example.org/mental-health/TraumaFocusedTherapy -> Trauma-focused therapy [local name: TraumaFocusedTherapy]
+
+        # Predicates
+        - http://www.wikidata.org/prop/direct/P780
+- http://www.wikidata.org/prop/direct/P279
+- http://www.w3.org/2000/01/rdf-schema#label
+- http://www.wikidata.org/prop/direct/P1343
+- http://schema.org/description
+- http://www.wikidata.org/prop/direct/P828
+- http://www.wikidata.org/prop/direct/P769
+- http://www.wikidata.org/prop/direct/P703
+- http://www.wikidata.org/prop/direct/P689
+- http://www.wikidata.org/prop/direct/P1050
+- http://www.wikidata.org/prop/direct/P2176
+- http://www.wikidata.org/prop/direct/P2868
+- http://www.wikidata.org/prop/direct/P1995
+- http://www.wikidata.org/prop/direct/P1889
+- http://www.wikidata.org/prop/direct/P5008
+- http://www.wikidata.org/prop/direct/P366
+- http://www.wikidata.org/prop/direct/P2239
+- http://www.wikidata.org/prop/direct/P5166
+- http://www.wikidata.org/prop/direct/P2650
+- http://www.wikidata.org/prop/direct/P31
+- http://www.wikidata.org/prop/direct/P921
+- http://www.wikidata.org/prop/direct/P2175
+- http://www.wikidata.org/prop/direct/P3780
+- http://www.wikidata.org/prop/direct/P636
+- http://www.wikidata.org/prop/direct/P129
+- http://www.wikidata.org/prop/direct/P361
+- http://www.wikidata.org/prop/direct/P3489
+- http://www.w3.org/2002/07/owl#sameAs
+- http://www.wikidata.org/prop/direct/P5572
+- http://www.wikidata.org/prop/direct/P910
+- http://www.wikidata.org/prop/direct/P101
+- http://www.wikidata.org/prop/direct/P527
+- http://www.wikidata.org/prop/direct/P7500
+- http://www.wikidata.org/prop/direct/P138
+- http://www.wikidata.org/prop/direct/P61
+- http://www.wikidata.org/prop/direct/P1424
+- http://www.wikidata.org/prop/direct/P8026
+- http://www.wikidata.org/prop/direct/P1963
+- http://www.wikidata.org/prop/direct/P171
+- http://www.wikidata.org/prop/direct/P1659
+- http://www.wikidata.org/prop/direct/P2293
+- http://www.wikidata.org/prop/direct/P301
+- http://www.wikidata.org/prop/direct/P1542
+- http://example.org/mental-health/managedBy
+- http://www.wikidata.org/prop/direct/P5137
+- http://www.wikidata.org/prop/direct/P924
+- http://www.wikidata.org/prop/direct/P4147
+- http://www.wikidata.org/prop/direct/P1056
+- http://www.wikidata.org/prop/direct/P923
+- http://www.wikidata.org/prop/direct/P461
+- http://example.org/mental-health/hasSymptom
+- http://example.org/mental-health/treatedBy
+- http://www.wikidata.org/prop/direct/P3364
+- http://www.wikidata.org/prop/direct/P509
+- http://www.wikidata.org/prop/direct/P12766
+- http://www.wikidata.org/prop/direct/P2975
+- http://www.wikidata.org/prop/direct/P6532
+- http://www.wikidata.org/prop/direct/P3493
+- http://www.wikidata.org/prop/direct/P1855
+- http://www.wikidata.org/prop/direct/P6104
+- http://www.wikidata.org/prop/direct/P2283
+- http://www.wikidata.org/prop/direct/P1269
+- http://www.wikidata.org/prop/direct/P1535
+- http://www.wikidata.org/prop/direct/P1552
+- http://www.wikidata.org/prop/direct/P180
+- http://www.wikidata.org/prop/direct/P4952
+- http://www.wikidata.org/prop/direct/P3082
+- http://www.wikidata.org/prop/direct/P1537
+- http://www.wikidata.org/prop/direct/P186
+- http://www.wikidata.org/prop/direct/P1060
+- http://www.wikidata.org/prop/direct/P1382
+- http://www.w3.org/1999/02/22-rdf-syntax-ns#type
+- http://www.wikidata.org/prop/direct/P1479
+- http://www.wikidata.org/prop/direct/P1647
+- http://www.wikidata.org/prop/direct/P1605
+- http://www.wikidata.org/prop/direct/P13353
+- http://www.wikidata.org/prop/direct/P176
+- http://www.wikidata.org/prop/direct/P13044
+- http://www.wikidata.org/prop/direct/P5132
+- http://www.wikidata.org/prop/direct/P2579
+
+        # Classes
+        - http://www.w3.org/2002/07/owl#Ontology
+- http://example.org/mental-health/Therapy
+- http://example.org/mental-health/Specialist
+- http://www.w3.org/2002/07/owl#ObjectProperty
+- http://www.w3.org/2002/07/owl#DatatypeProperty
+- http://example.org/mental-health/Symptom
+- http://example.org/mental-health/PsychologicalDisorder
+- http://www.w3.org/2002/07/owl#Class
+- http://example.org/mental-health/Medication
+- http://example.org/mental-health/MedicationClass
+
+        # Sample triples
+        - http://www.wikidata.org/entity/Q706845 http://www.wikidata.org/prop/direct/P780 http://www.wikidata.org/entity/Q12192
+- http://www.wikidata.org/entity/Q21174758 http://www.wikidata.org/prop/direct/P780 http://www.wikidata.org/entity/Q127076
+- http://www.wikidata.org/entity/Q27677618 http://www.wikidata.org/prop/direct/P279 http://www.wikidata.org/entity/Q10267817
+- http://www.wikidata.org/entity/Q76980831 http://www.w3.org/2000/01/rdf-schema#label Low Grade Inflammation in Childhood Obesity : an Independent Risk Factor for Endothelial Dysfunction
+- http://www.wikidata.org/entity/Q276469 http://www.wikidata.org/prop/direct/P1343 http://www.wikidata.org/entity/Q19180675
+- http://www.wikidata.org/entity/P10408 http://schema.org/description specific event or occurrence a work was created during
+- http://www.wikidata.org/entity/Q77776 http://schema.org/description state of inflammation
+- http://www.wikidata.org/entity/Q21173571 http://www.wikidata.org/prop/direct/P828 http://www.wikidata.org/entity/Q410871
+- http://www.wikidata.org/entity/Q21175345 http://www.w3.org/2000/01/rdf-schema#label 1,1,1,2-tetrachloroethane exposure
+- http://www.wikidata.org/entity/Q55784771 http://schema.org/description human disease
+- http://www.wikidata.org/entity/Q65392735 http://schema.org/description clinical trial
+- http://www.wikidata.org/entity/Q10913792 http://schema.org/description any gas that may ignite
+- http://www.wikidata.org/entity/Q420262 http://www.wikidata.org/prop/direct/P769 http://www.wikidata.org/entity/Q110969665
+- http://www.wikidata.org/entity/Q1498002 http://www.w3.org/2000/01/rdf-schema#label Ulota crispa
+- http://www.wikidata.org/entity/Q153 http://www.wikidata.org/prop/direct/P703 http://www.wikidata.org/entity/Q15978631
+- http://www.wikidata.org/entity/Q21174223 http://www.wikidata.org/prop/direct/P689 http://www.wikidata.org/entity/Q1074
+- http://www.wikidata.org/entity/Q21115819 http://www.w3.org/2000/01/rdf-schema#label Glutamate ionotropic receptor NMDA type subunit 2C
+- http://www.wikidata.org/entity/Q102296143 http://www.w3.org/2000/01/rdf-schema#label spermatogenic failure 43
+- http://www.wikidata.org/entity/Q21175027 http://www.wikidata.org/prop/direct/P689 http://www.wikidata.org/entity/Q11068
+- http://www.wikidata.org/entity/Q420383 http://www.wikidata.org/prop/direct/P769 http://www.wikidata.org/entity/Q407241
+
+        # Label examples
+        - http://example.org/mental-health/MentalHealthOntology -> Mental health ontology
+- http://example.org/mental-health/MindfulnessBasedCognitiveTherapy -> Mindfulness-based cognitive therapy
+- http://example.org/mental-health/SocialWorker -> Social worker
+- http://example.org/mental-health/belongsToClass -> belongs to class
+- http://example.org/mental-health/hasSymptom -> has symptom
+- http://example.org/mental-health/managedBy -> managed by
+- http://example.org/mental-health/therapyType -> therapy type
+- http://example.org/mental-health/treatedBy -> treated by
+- http://example.org/mental-health/usedFor -> used for
+- http://www.wikidata.org/entity/P10039 -> Musées Nationaux Recuperation ID
+- http://www.wikidata.org/entity/P10291 -> Wikisimpsons article ID
+- http://www.wikidata.org/entity/P10408 -> created during
+- http://www.wikidata.org/entity/P1071 -> location of creation
+- http://www.wikidata.org/entity/P10951 -> Modstand person ID
+- http://www.wikidata.org/entity/P115 -> home venue
+- http://www.wikidata.org/entity/P1158 -> location of landing
+- http://www.wikidata.org/entity/P11600 -> Rate Your Music venue ID
+- http://www.wikidata.org/entity/P119 -> place of burial
+- http://www.wikidata.org/entity/P12585 -> Touhou Wiki ID
+- http://www.wikidata.org/entity/P1264 -> valid in period

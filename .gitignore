@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Local environments / dependencies
+.vendor/
+.vendor_*/
+.vendor_ui/
+.venv/
+venv/
+
+# Streamlit / caches
+.streamlit/
+
+# Large training artifacts not needed in final release
+*.pkl
+*.pt
+*.ckpt
+
+# OS
+Thumbs.db
+.DS_Store

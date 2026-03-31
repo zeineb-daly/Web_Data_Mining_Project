@@ -1,0 +1,6 @@
+SWRL rule applied:
+Person(?p), age(?p, ?a), greaterThan(?a, 60) -> oldPerson(?p)
+
+Inferred oldPerson instances:
+- Marie
+- Peter

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <style>
+    #vis.vega-embed {
+      width: 100%;
+      display: flex;
+    }
+
+    #vis.vega-embed details,
+    #vis.vega-embed details summary {
+      position: relative;
+    }
+  </style>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega@6"></script>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega-lite@6.1.0"></script>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega-embed@7"></script>
+</head>
+<body>
+  <div id="vis"></div>
+  <script>
+    (function(vegaEmbed) {
+      var spec = {"config": {"view": {"continuousWidth": 300, "continuousHeight": 300}}, "data": {"values": [{"model": "qwen05b_bonus", "metric": "baseline_correct", "value": 0}, {"model": "qwen05b_bonus", "metric": "rag_correct", "value": 3}, {"model": "qwen15b", "metric": "baseline_correct", "value": 0}, {"model": "qwen15b", "metric": "rag_correct", "value": 1}, {"model": "qwen15b_v2", "metric": "baseline_correct", "value": 1}, {"model": "qwen15b_v2", "metric": "rag_correct", "value": 3}, {"model": "qwen15b_v3", "metric": "baseline_correct", "value": 1}, {"model": "qwen15b_v3", "metric": "rag_correct", "value": 3}]}, "mark": {"type": "bar"}, "encoding": {"color": {"field": "metric", "title": "Mesure", "type": "nominal"}, "tooltip": [{"field": "model", "type": "nominal"}, {"field": "metric", "type": "nominal"}, {"field": "value", "type": "quantitative"}], "x": {"field": "model", "title": "Modele", "type": "nominal"}, "xOffset": {"field": "metric", "type": "nominal"}, "y": {"field": "value", "title": "Nombre de bonnes reponses", "type": "quantitative"}}, "height": 400, "title": "Comparaison Baseline vs RAG", "width": 700, "$schema": "https://vega.github.io/schema/vega-lite/v6.1.0.json"};
+      var embedOpt = {"mode": "vega-lite"};
+
+      function showError(el, error){
+          el.innerHTML = ('<div style="color:red;">'
+                          + '<p>JavaScript Error: ' + error.message + '</p>'
+                          + "<p>This usually means there's a typo in your chart specification. "
+                          + "See the javascript console for the full traceback.</p>"
+                          + '</div>');
+          throw error;
+      }
+      const el = document.getElementById('vis');
+      vegaEmbed("#vis", spec, embedOpt)
+        .catch(error => showError(el, error));
+    })(vegaEmbed);
+
+  </script>
+</body>
+</html>

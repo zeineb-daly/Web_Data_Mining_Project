@@ -1,0 +1,27 @@
+Rule-based vs embedding-based reasoning
+
+Rule used on the project KB:
+treatedBy(?d, ?m) ^ belongsToClass(?m, SelectiveSerotoninReuptakeInhibitor) -> SSRIResponsiveDisorder(?d)
+
+Disorders inferred by the symbolic rule:
+- http://example.org/mental-health/Agoraphobia
+- http://example.org/mental-health/AnxietyDisorder
+- http://example.org/mental-health/MajorDepressiveDisorder
+- http://example.org/mental-health/ObsessiveCompulsiveDisorder
+- http://example.org/mental-health/PanicDisorder
+- http://example.org/mental-health/SocialAnxietyDisorder
+
+Embedding-side comparison using nearest neighbors from the best KGE model:
+- For http://example.org/mental-health/Agoraphobia, nearest neighbors include:
+  http://www.wikidata.org/entity/Q63338404 (cos=0.3597)
+  http://www.wikidata.org/entity/Q55784947 (cos=0.3572)
+  http://www.wikidata.org/entity/Q115966558 (cos=0.3549)
+- For http://example.org/mental-health/MajorDepressiveDisorder, nearest neighbors include:
+  http://www.wikidata.org/entity/Q21271209 (cos=0.3614)
+  http://www.wikidata.org/entity/Q20965168 (cos=0.3492)
+  http://www.wikidata.org/entity/Q15439476 (cos=0.3485)
+
+Interpretation:
+- The symbolic rule gives exact logical inferences for disorders connected to SSRI medications or the SSRI class.
+- The embedding model does not reproduce the rule explicitly, but it can place semantically related disorders and treatments close together in vector space.
+- This shows the classic difference from the course: rule-based reasoning is exact and interpretable, while embedding-based reasoning is approximate and similarity-driven.

@@ -1,0 +1,137 @@
+{
+  "http://example.org/mental-health/Agoraphobia": [
+    {
+      "entity": "http://www.wikidata.org/entity/Q63338404",
+      "label": "Comparison of Asthma-related Outcomes and Costs in Pediatric Subjects That Received Fluticasone Propionate, Budesonide or Montelukast in a Large Managed Care Population",
+      "cosine_similarity": 0.3597292900085449
+    },
+    {
+      "entity": "http://www.wikidata.org/entity/Q55784947",
+      "label": "autosomal recessive mendelian susceptibility to mycobacterial diseases due to complete RORgamma receptor deficiency",
+      "cosine_similarity": 0.3571617901325226
+    },
+    {
+      "entity": "http://www.wikidata.org/entity/Q115966558",
+      "label": "Q115966558",
+      "cosine_similarity": 0.3549146354198456
+    },
+    {
+      "entity": "http://www.wikidata.org/entity/Q55784759",
+      "label": "combined immunodeficiency due to OX40 deficiency",
+      "cosine_similarity": 0.3477926552295685
+    },
+    {
+      "entity": "http://www.wikidata.org/entity/Q1071905",
+      "label": "Leonurus japonicus",
+      "cosine_similarity": 0.3239036500453949
+    }
+  ],
+  "http://example.org/mental-health/MajorDepressiveDisorder": [
+    {
+      "entity": "http://www.wikidata.org/entity/Q21271209",
+      "label": "Himantormia lugubris",
+      "cosine_similarity": 0.36138448119163513
+    },
+    {
+      "entity": "http://www.wikidata.org/entity/Q20965168",
+      "label": "tetrachloronaphthalene",
+      "cosine_similarity": 0.34916430711746216
+    },
+    {
+      "entity": "http://www.wikidata.org/entity/Q15439476",
+      "label": "K. Frank Austen",
+      "cosine_similarity": 0.34846240282058716
+    },
+    {
+      "entity": "http://www.wikidata.org/entity/Q29006255",
+      "label": "Olanzapine Glenmark",
+      "cosine_similarity": 0.34821417927742004
+    },
+    {
+      "entity": "http://www.wikidata.org/entity/Q1341244",
+      "label": "energy poverty",
+      "cosine_similarity": 0.34509947896003723
+    }
+  ],
+  "http://example.org/mental-health/BipolarDisorder": [
+    {
+      "entity": "http://www.wikidata.org/entity/Q107214390",
+      "label": "Study of the Analytical Performance of Different Salivary Self-collection Methods for the Detection of COVID-19",
+      "cosine_similarity": 0.42711055278778076
+    },
+    {
+      "entity": "http://www.wikidata.org/entity/Q16824572",
+      "label": "paritaprevir",
+      "cosine_similarity": 0.3549337685108185
+    },
+    {
+      "entity": "http://www.wikidata.org/entity/Q116048916",
+      "label": "E95B-BL-41",
+      "cosine_similarity": 0.345382958650589
+    },
+    {
+      "entity": "http://www.wikidata.org/entity/Q830806",
+      "label": "beta adrenergic receptor",
+      "cosine_similarity": 0.32380685210227966
+    },
+    {
+      "entity": "http://www.wikidata.org/entity/Q29006367",
+      "label": "Prezista",
+      "cosine_similarity": 0.32352399826049805
+    }
+  ],
+  "http://example.org/mental-health/CognitiveBehavioralTherapy": [
+    {
+      "entity": "http://www.wikidata.org/entity/Q21175071",
+      "label": "propane exposure",
+      "cosine_similarity": 0.3691524267196655
+    },
+    {
+      "entity": "http://www.wikidata.org/entity/Q4811191",
+      "label": "Astragalin",
+      "cosine_similarity": 0.3629501163959503
+    },
+    {
+      "entity": "http://www.wikidata.org/entity/Q116101436",
+      "label": "Q116101436",
+      "cosine_similarity": 0.3524553179740906
+    },
+    {
+      "entity": "http://www.wikidata.org/entity/Q116089763",
+      "label": "Q116089763",
+      "cosine_similarity": 0.33795392513275146
+    },
+    {
+      "entity": "http://www.wikidata.org/entity/Q70702",
+      "label": "alkaloid",
+      "cosine_similarity": 0.33683496713638306
+    }
+  ],
+  "http://example.org/mental-health/SelectiveSerotoninReuptakeInhibitor": [
+    {
+      "entity": "http://www.wikidata.org/entity/Q334477",
+      "label": "selective serotonin reuptake inhibitor",
+      "cosine_similarity": 0.38147491216659546
+    },
+    {
+      "entity": "http://www.wikidata.org/entity/Q1956682",
+      "label": "myoglobinuria",
+      "cosine_similarity": 0.3498961329460144
+    },
+    {
+      "entity": "http://www.wikidata.org/entity/Q116095355",
+      "label": "Q116095355",
+      "cosine_similarity": 0.33718764781951904
+    },
+    {
+      "entity": "http://www.wikidata.org/entity/Q116122069",
+      "label": "Q116122069",
+      "cosine_similarity": 0.3307603597640991
+    },
+    {
+      "entity": "http://www.wikidata.org/entity/Q61913399",
+      "label": "nephrotic syndrome type 8",
+      "cosine_similarity": 0.3275066614151001
+    }
+  ]
+}
